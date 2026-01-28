@@ -25,7 +25,7 @@ DEVICE_NAME="Redmi Note 11E Pro/Redmi Note 11 Pro 5G/POCO X4 Pro 5G"          # 
 KERNEL_NAME="Paimon"    # Kernel name
 KERNEL_DEFCONFIG="${DEVICE_CODENAME}_defconfig"
 ANYKERNEL3_DIR=$PWD/AnyKernel3/
-FINAL_KERNEL_ZIP="${KERNEL_NAME}-Kernel-${DEVICE_CODENAME}-$(date '+%Y%m%d').zip"
+FINAL_KERNEL_ZIP="Kernel-${DEVICE_CODENAME}-$(date '+%Y%m%d').zip"
 
 # Set Build Status (Change to "TESTING" if needed)
 BUILD_STATUS="STABLE"
